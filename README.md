@@ -1,6 +1,6 @@
 # web-demos — Demo Website Paket (Mandiri Panel Teknik DEMO)
 
-Situs demo untuk tiga paket jasa pembuatan website profil usaha. Semua merek, angka, dan kontak bersifat **fiktif** dan diberi label DEMO; harga hanya contoh, belum penawaran final.
+Situs demo untuk tiga paket jasa pembuatan website profil usaha. Semua merek, angka, dan kontak bersifat **fiktif** dan diberi label DEMO. Halaman demo sengaja tidak mencantumkan harga paket.
 
 ## Struktur
 
