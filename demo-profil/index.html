@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mandiri Panel Teknik (DEMO) — Panel, Instalasi &amp; Maintenance Listrik</title>
+<meta name="description" content="Contoh website Paket Profil: profil usaha panel dan instalasi listrik lengkap dengan layanan, portofolio, dan kontak. Data fiktif untuk keperluan demo." />
+<style>
+  :root{
+    --navy:#0b2545; --navy-2:#12345c; --gold:#f5b301; --gold-2:#ffd24a;
+    --bg:#f8fafc; --ink:#0f172a; --muted:#5b6b82; --card:#ffffff; --line:#e2e8f0;
+    --radius:14px; --shadow:0 12px 30px rgba(11,37,69,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  .demo-bar{background:#111827;color:#fff;font-size:12px;letter-spacing:.04em;text-align:center;padding:8px 12px}
+  .demo-bar strong{color:var(--gold-2)}
+
+  header.site{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .mark{width:44px;height:44px;border-radius:10px;background:var(--navy);color:var(--gold-2);display:grid;place-items:center;font-weight:800;font-size:18px}
+  .brand b{display:block;font-size:15px;color:var(--navy);line-height:1.15}
+  .brand .sub{font-size:10.5px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+  .brand .tag{font-style:normal;font-size:10px;font-weight:700;color:#b07f00}
+  nav.links{display:flex;gap:4px;align-items:center}
+  nav.links a{padding:9px 12px;border-radius:8px;text-decoration:none;font-size:14px;font-weight:500;color:#334155}
+  nav.links a:hover{background:var(--bg);color:var(--navy)}
+
+  .btn{display:inline-flex;align-items:center;gap:8px;border-radius:10px;padding:12px 20px;font-weight:700;font-size:14.5px;text-decoration:none;border:1px solid transparent;cursor:pointer}
+  .btn-gold{background:var(--gold);color:#1f2a00;box-shadow:0 8px 20px rgba(245,179,1,.35)}
+  .btn-gold:hover{filter:brightness(1.05)}
+  .btn-ghost{border-color:rgba(255,210,74,.7);color:var(--gold-2)}
+  .btn-ghost:hover{background:var(--gold);color:#1f2a00}
+  .btn-line{border-color:#cbd5e1;background:#fff;color:var(--navy)}
+  .btn-line:hover{border-color:var(--gold);color:var(--navy)}
+  .btn-sm{padding:9px 14px;font-size:13px;border-radius:8px}
+
+  .hero{position:relative;color:#fff;background:
+      radial-gradient(1200px 500px at 85% -10%, rgba(245,179,1,.22), transparent 60%),
+      linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 60%, #0a1c33 100%);
+    overflow:hidden}
+  .hero:after{content:"";position:absolute;inset:0;opacity:.16;
+    background-image:linear-gradient(rgba(255,255,255,.18) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.18) 1px,transparent 1px);
+    background-size:44px 44px; -webkit-mask-image:linear-gradient(180deg,transparent,#000 30%,transparent); mask-image:linear-gradient(180deg,transparent,#000 30%,transparent)}
+  .hero .wrap{position:relative;z-index:1;padding:72px 20px 80px}
+  .kicker{font-size:11.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-2);margin:0 0 14px}
+  h1{margin:0;font-size:clamp(32px,5.4vw,54px);line-height:1.05;letter-spacing:-.02em;font-weight:900;color:var(--gold-2)}
+  .hero p.lead{margin:18px 0 0;max-width:640px;font-size:clamp(15px,1.6vw,18px);color:#dbe6f3}
+  .hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+
+  section{padding:72px 0}
+  .sec-head{max-width:660px;margin:0 auto 40px;text-align:center}
+  .sec-head .kicker{color:#b07f00;margin-bottom:10px}
+  h2{margin:0;font-size:clamp(24px,3vw,34px);letter-spacing:-.02em;color:var(--navy);font-weight:800}
+  .rule{width:72px;height:4px;border-radius:4px;background:var(--gold);margin:16px auto 18px}
+  .sec-head p{margin:0;color:var(--muted)}
+  .grid{display:grid;gap:20px}
+  .g4{grid-template-columns:repeat(4,1fr)}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);transition:transform .25s ease,border-color .25s ease}
+  .card:hover{transform:translateY(-6px);border-color:var(--gold)}
+  .icon{width:48px;height:48px;border-radius:12px;background:var(--navy);color:var(--gold-2);display:grid;place-items:center;font-size:20px;font-weight:800}
+  .card h3{margin:16px 0 8px;font-size:16px;color:var(--navy)}
+  .card p{margin:0;font-size:14px;color:var(--muted)}
+
+  .white{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .imgph{border-radius:var(--radius);border:1px dashed #b9c4d4;background:repeating-linear-gradient(45deg,#eef2f7,#eef2f7 12px,#e4eaf2 12px,#e4eaf2 24px);color:#5b6b82;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;display:grid;place-items:center;text-align:center;padding:20px;min-height:260px;overflow:hidden}
+  .about p.body{color:var(--muted);font-size:15px}
+  .vm{display:grid;gap:16px;margin-top:26px}
+  .vm article{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .vm h4{margin:0 0 6px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#b07f00}
+  .vm p{margin:0;font-size:14px;color:#475569}
+  .vm ol{margin:0;padding-left:18px;font-size:14px;color:#475569}
+
+  /* portfolio */
+  .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 26px}
+  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-size:13.5px;font-weight:600;color:#475569;cursor:pointer}
+  .chip:hover{border-color:var(--gold);color:var(--navy)}
+  .chip.active{background:var(--navy);border-color:var(--navy);color:#fff}
+  .pf{display:grid;gap:22px;grid-template-columns:repeat(3,1fr)}
+  .pf article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .25s ease,border-color .25s ease}
+  .pf article:hover{transform:translateY(-5px);border-color:var(--gold)}
+  .pf .ph{aspect-ratio:4/3;background:repeating-linear-gradient(45deg,#eef2f7,#eef2f7 12px,#e4eaf2 12px,#e4eaf2 24px);display:grid;place-items:center;text-align:center;color:#5b6b82;font-size:11px;font-weight:800;letter-spacing:.1em;padding:12px;text-transform:uppercase;border-bottom:1px solid var(--line)}
+  .pf .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .badge{align-self:flex-start;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--navy);background:#eaf1fb;border-radius:999px;padding:5px 10px}
+  .pf h3{margin:0;font-size:16px;color:var(--navy);line-height:1.3}
+  .pf p{margin:0;font-size:13.5px;color:var(--muted)}
+  .pf .il{font-size:11px;color:#94a3b8;font-style:italic}
+  .pf-more{display:none;text-align:center;margin-top:28px}
+
+  .contact{background:var(--navy);color:#fff}
+  .contact h2{color:#fff}
+  .contact .sec-head p{color:#c7d6e8}
+  .contact .sec-head .kicker{color:var(--gold-2)}
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .c-card{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.05);border-radius:var(--radius);padding:22px}
+  .c-card h3{margin:0 0 8px;font-size:15px}
+  .c-card p{margin:0;font-size:14px;color:#dbe6f3}
+  .c-note{margin:22px 0 0;text-align:center;font-size:12.5px;color:#9fb3ca}
+  .contact .actions{display:flex;justify-content:center;margin-top:28px}
+
+  footer{background:#081a30;color:#93a5bb;font-size:12.5px;padding:22px 0;text-align:center}
+
+  details.mm{display:none;position:relative}
+  @media (max-width:900px){
+    .g4{grid-template-columns:repeat(2,1fr)}
+    .g3,.pf,.contact-grid{grid-template-columns:1fr}
+    .about{grid-template-columns:1fr}
+    nav.links{display:none}
+    details.mm{display:block}
+    details.mm summary{list-style:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);display:grid;place-items:center;cursor:pointer;font-size:20px;color:var(--navy)}
+    details.mm summary::-webkit-details-marker{display:none}
+    details.mm[open] .mm-panel{position:absolute;right:0;top:52px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);min-width:210px;padding:8px;z-index:40}
+    .mm-panel a{display:block;padding:11px 12px;border-radius:8px;text-decoration:none;font-size:14px;font-weight:500;color:#334155}
+    .mm-panel a:hover{background:var(--bg)}
+    .hero .wrap{padding:56px 20px 64px}
+    section{padding:56px 0}
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-bar">DEMO <strong>PAKET PROFIL</strong> · tampilan contoh, nama usaha &amp; angka fiktif · contoh harga <strong>Rp1.200.000</strong> (belum penawaran final) + domain tahun pertama</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#beranda">
+      <span class="mark">MP</span>
+      <span><b>Mandiri Panel Teknik <em class="tag">(DEMO)</em></b><span class="sub">Panel, Instalasi &amp; Maintenance Listrik</span></span>
+    </a>
+    <nav class="links">
+      <a href="#beranda">Beranda</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#portofolio">Portofolio</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <details class="mm">
+      <summary aria-label="Menu">☰</summary>
+      <div class="mm-panel">
+        <a href="#beranda">Beranda</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#portofolio">Portofolio</a>
+        <a href="#kontak">Kontak</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main>
+  <!-- 1. HERO -->
+  <section class="hero" id="beranda">
+    <div class="wrap">
+      <p class="kicker">Mandiri Panel Teknik</p>
+      <h1>Kerja Rapi, Listrik Aman, Dekat dengan Pelanggan.</h1>
+      <p class="lead">Contoh halaman utama untuk Paket Profil: menampilkan layanan, cerita singkat usaha, portofolio pekerjaan, dan kontak — semua dalam satu halaman.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="#kontak">Hubungi Kami</a>
+        <a class="btn btn-ghost" href="#layanan">Lihat Layanan</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. LAYANAN -->
+  <section id="layanan">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Layanan</p>
+        <h2>Layanan Utama</h2>
+        <div class="rule"></div>
+        <p>Empat kartu layanan — silakan sesuaikan dengan layanan riil usaha (teks di bawah contoh).</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <div class="icon">⚡</div>
+          <h3>Rakit Panel Listrik</h3>
+          <p>Perakitan panel distribusi dan panel kontrol sesuai kebutuhan.</p>
+        </article>
+        <article class="card">
+          <div class="icon">🔌</div>
+          <h3>Instalasi &amp; Wiring</h3>
+          <p>Instalasi kabel, tray, dan penerangan untuk gedung maupun industri.</p>
+        </article>
+        <article class="card">
+          <div class="icon">🛠️</div>
+          <h3>Servis &amp; Maintenance</h3>
+          <p>Pemeriksaan berkala dan perbaikan agar pasokan listrik tetap stabil.</p>
+        </article>
+        <article class="card">
+          <div class="icon">📐</div>
+          <h3>Konsultasi Teknis</h3>
+          <p>Diskusi awal kebutuhan daya dan rencana pekerjaan listrik.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. TENTANG + VISI MISI -->
+  <section class="white" id="tentang">
+    <div class="wrap">
+      <div class="about">
+        <div class="imgph">FOTO ILUSTRASI<br>— ganti dengan foto asli usaha —</div>
+        <div>
+          <p class="kicker" style="color:#b07f00;letter-spacing:.26em;font-size:11.5px;text-transform:uppercase;margin:0 0 10px">Tentang Kami</p>
+          <h2>Tentang Mandiri Panel Teknik <em style="font-style:normal;font-size:14px;color:#b07f00">(DEMO)</em></h2>
+          <div class="rule" style="margin:16px 0 20px"></div>
+          <p class="body">[ISI_DESKRIPSI_PERUSAHAAN] — contoh paragraf singkat tentang latar belakang, pengalaman, dan komitmen terhadap keselamatan serta kualitas pekerjaan.</p>
+          <div class="vm">
+            <article>
+              <h4>Visi</h4>
+              <p>[ISI_VISI_PERUSAHAAN] — contoh: menjadi mitra kelistrikan yang dapat diandalkan di wilayah layanan.</p>
+            </article>
+            <article>
+              <h4>Misi</h4>
+              <ol>
+                <li>[ISI_MISI_1] — contoh: menjaga mutu dan keselamatan setiap pekerjaan.</li>
+                <li>[ISI_MISI_2] — contoh: melayani pelanggan dengan komunikasi yang jelas.</li>
+              </ol>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PORTOFOLIO -->
+  <section id="portofolio">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Portofolio</p>
+        <h2>Contoh Pekerjaan</h2>
+        <div class="rule"></div>
+        <p>Kartu portofolio dengan filter kategori. Semua foto di halaman ini masih placeholder — bukan foto proyek klien.</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="Filter portofolio">
+        <button class="chip active" data-filter="semua" type="button">Semua</button>
+        <button class="chip" data-filter="panel" type="button">Rakit Panel</button>
+        <button class="chip" data-filter="instalasi" type="button">Instalasi</button>
+        <button class="chip" data-filter="maintenance" type="button">Maintenance</button>
+      </div>
+
+      <div class="pf" id="pf-grid"></div>
+
+      <div class="pf-more">
+        <button class="btn btn-line" id="pf-more-btn" type="button">Lihat semua 12 portofolio</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. KONTAK / CTA -->
+  <section class="contact" id="kontak">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Kontak</p>
+        <h2>Butuh Bantuan Kelistrikan?</h2>
+        <div class="rule"></div>
+        <p>Hubungi kami lewat kontak di bawah ini.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="c-card">
+          <h3>WhatsApp / Telepon</h3>
+          <p>[ISI_NOMOR_WA]</p>
+        </div>
+        <div class="c-card">
+          <h3>Email</h3>
+          <p>[ISI_EMAIL]</p>
+        </div>
+        <div class="c-card">
+          <h3>Alamat</h3>
+          <p>[ISI_ALAMAT]</p>
+        </div>
+      </div>
+      <p class="c-note">Placeholder sengaja tidak dijadikan tautan telp/email/Maps — tombol WhatsApp &amp; peta dipasang setelah data asli tersedia.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="#beranda">Konsultasi via WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  DEMO Paket Profil — contoh tampilan website profil usaha. Nama usaha, angka, dan teks pada halaman ini fiktif; harga Rp1.200.000 hanya contoh, bukan penawaran final.
+</footer>
+
+<script>
+  const proyek = [
+    { kat: "panel",      judul: "Rakit Panel Distribusi",      ket: "Deskripsi singkat lingkup pekerjaan (contoh)." },
+    { kat: "maintenance", judul: "Maintenance Panel Berkala",  ket: "Deskripsi singkat pekerjaan (contoh)." },
+    { kat: "instalasi",  judul: "Instalasi Kabel & Tray",      ket: "Deskripsi singkat pekerjaan (contoh)." },
+    { kat: "panel",      judul: "Panel Kontrol Motor",         ket: "Deskripsi singkat pekerjaan (contoh)." },
+    { kat: "instalasi",  judul: "Penerangan Gedung",           ket: "Deskripsi singkat pekerjaan (contoh)." },
+    { kat: "maintenance", judul: "Perbaikan Sirkuit Kontrol",  ket: "Deskripsi singkat pekerjaan (contoh)." },
+    { kat: "panel",      judul: "Panel Distribusi Tambahan",   ket: "Deskripsi singkat pekerjaan (contoh)." },
+    { kat: "instalasi",  judul: "Instalasi Daya Mesin",        ket: "Deskripsi singkat pekerjaan (contoh)." },
+    { kat: "maintenance", judul: "Inspeksi & Pengujian",       ket: "Deskripsi singkat pekerjaan (contoh)." },
+    { kat: "panel",      judul: "Retrofit Panel Lama",         ket: "Deskripsi singkat pekerjaan (contoh)." },
+    { kat: "instalasi",  judul: "Grounding & Tray",            ket: "Deskripsi singkat pekerjaan (contoh)." },
+    { kat: "maintenance", judul: "Servis Panel Panggilan",     ket: "Deskripsi singkat pekerjaan (contoh)." }
+  ];
+  const label = { panel: "Rakit Panel", instalasi: "Instalasi", maintenance: "Maintenance" };
+  const grid = document.getElementById("pf-grid");
+  const moreWrap = document.querySelector(".pf-more");
+  const moreBtn = document.getElementById("pf-more-btn");
+  let activeFilter = "semua";
+  let showAll = false;
+
+  function render() {
+    const items = proyek.filter(p => activeFilter === "semua" || p.kat === activeFilter);
+    const visible = (activeFilter === "semua" && !showAll) ? items.slice(0, 6) : items;
+    grid.innerHTML = visible.map(p => `
+      <article>
+        <div class="ph">FOTO ILUSTRASI</div>
+        <div class="body">
+          <span class="badge">${label[p.kat]}</span>
+          <h3>${p.judul}</h3>
+          <p>${p.ket}</p>
+          <span class="il">foto ilustrasi — bukan proyek klien</span>
+        </div>
+      </article>`).join("");
+    moreWrap.style.display = (activeFilter === "semua") ? "block" : "none";
+    moreBtn.textContent = showAll ? "Tampilkan 6 kartu saja" : "Lihat semua " + proyek.length + " portofolio";
+  }
+  document.querySelectorAll(".chip").forEach(btn => btn.addEventListener("click", () => {
+    document.querySelectorAll(".chip").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    activeFilter = btn.dataset.filter;
+    showAll = false;
+    render();
+  }));
+  moreBtn.addEventListener("click", () => { showAll = !showAll; render(); });
+  render();
+</script>
+</body>
+</html>
