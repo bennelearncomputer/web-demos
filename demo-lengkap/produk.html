@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Katalog Produk — Mandiri Panel Teknik (DEMO)</title>
+<link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+<div class="demo-bar">DEMO <strong>PAKET LENGKAP</strong> · tampilan contoh, data fiktif · contoh harga <strong>Rp2.000.000</strong> (belum penawaran final)</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="./index.html">
+      <span class="mark">MP</span>
+      <span><b>Mandiri Panel Teknik <em class="tag">(DEMO)</em></b><span class="sub">Panel, Instalasi &amp; Maintenance Listrik</span></span>
+    </a>
+    <nav class="links">
+      <a href="./index.html">Beranda</a>
+      <a href="./layanan.html">Layanan</a>
+      <a class="on" href="./produk.html">Katalog</a>
+      <a href="./tentang.html">Tentang</a>
+      <a href="./kontak.html">Kontak</a>
+    </nav>
+    <details class="mm"><summary aria-label="Menu">☰</summary>
+      <div class="mm-panel">
+        <a href="./index.html">Beranda</a><a href="./layanan.html">Layanan</a><a href="./produk.html">Katalog</a><a href="./tentang.html">Tentang</a><a href="./kontak.html">Kontak</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main>
+  <section class="hero sm">
+    <div class="wrap">
+      <p class="crumb"><a href="./index.html">Beranda</a> / Katalog</p>
+      <h1>Katalog Produk &amp; Panel</h1>
+      <p class="lead">Contoh halaman katalog: kartu produk dengan ringkasan spesifikasi dan tombol tanya via WhatsApp. Ini katalog informasi — tanpa keranjang, tanpa checkout, tanpa pembayaran online.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="prod" id="katalog"></div>
+      <p class="note">Semua nama produk, slogan, dan angka spesifikasi di halaman ini placeholder. Tombol "Tanya via WhatsApp" di versi jadi membuka chat ke nomor resmi; pada demo diarahkan ke halaman kontak.</p>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <h2>Butuh Produk di Luar Daftar?</h2>
+      <div class="rule"></div>
+      <p>Sampaikan kebutuhan spesifik Anda — kami cek ketersediaan dan estimasi pengerjaan.</p>
+      <p style="margin:0 0 22px"><a class="btn btn-gold" href="./kontak.html">Hubungi Kami</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>DEMO Paket Lengkap — data dan teks fiktif. <a href="../">← Semua demo</a></footer>
+
+<script>
+  const produk = [
+    { kat:"Panel Distribusi", nama:"[NAMA_PRODUK_1]", ket:"[DESKRIPSI_PRODUK_1]", spek:[["Tegangan","[ISI_TEGANGAN]"],["Arus","[ISI_ARUS]"],["Bahan","[ISI_BAHAN]"]] },
+    { kat:"Panel Distribusi", nama:"[NAMA_PRODUK_2]", ket:"[DESKRIPSI_PRODUK_2]", spek:[["Tegangan","[ISI_TEGANGAN]"],["Arus","[ISI_ARUS]"],["Bahan","[ISI_BAHAN]"]] },
+    { kat:"Panel Kontrol",  nama:"[NAMA_PRODUK_3]", ket:"[DESKRIPSI_PRODUK_3]", spek:[["Tegangan","[ISI_TEGANGAN]"],["Fitur","[ISI_FITUR]"],["Bahan","[ISI_BAHAN]"]] },
+    { kat:"Panel Kontrol",  nama:"[NAMA_PRODUK_4]", ket:"[DESKRIPSI_PRODUK_4]", spek:[["Tegangan","[ISI_TEGANGAN]"],["Fitur","[ISI_FITUR]"],["Bahan","[ISI_BAHAN]"]] },
+    { kat:"Panel Kapasitor",nama:"[NAMA_PRODUK_5]", ket:"[DESKRIPSI_PRODUK_5]", spek:[["Kapasitas","[ISI_KAPASITAS]"],["Tegangan","[ISI_TEGANGAN]"],["Bahan","[ISI_BAHAN]"]] },
+    { kat:"Aksesori",       nama:"[NAMA_PRODUK_6]", ket:"[DESKRIPSI_PRODUK_6]", spek:[["Fungsi","[ISI_FUNGSI]"],["Tipe","[ISI_TIPE]"],["Bahan","[ISI_BAHAN]"]] }
+  ];
+  document.getElementById("katalog").innerHTML = produk.map(p => `
+    <article>
+      <div class="ph">FOTO PRODUK (ILUSTRASI)</div>
+      <div class="body">
+        <span class="badge">${p.kat}</span>
+        <h3>${p.nama}</h3>
+        <p>${p.ket}</p>
+        <dl>${p.spek.map(s => `<dt>${s[0]}</dt><dd>${s[1]}</dd>`).join("")}</dl>
+        <div class="cta"><a class="btn btn-line btn-sm" href="./kontak.html">Tanya via WhatsApp</a></div>
+      </div>
+    </article>`).join("");
+</script>
+</body>
+</html>
